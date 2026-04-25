@@ -1,0 +1,69 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[18.72,47.76],[18.75,47.74],[18.80,47.73],[18.85,47.73],[18.90,47.74],[18.94,47.76],[18.97,47.77],[18.99,47.80],[18.97,47.82],[18.93,47.83],[18.88,47.83],[18.82,47.82],[18.76,47.80],[18.73,47.79],[18.72,47.76]]]
+      },
+      "properties": {
+        "source": "Copernicus EMS",
+        "activation": "EMSR759",
+        "event": "Danube Flood Hungary-Austria-Slovakia",
+        "date": "2024-09-16",
+        "satellite": "Sentinel-1 SAR",
+        "product_type": "Observed Flood Extent",
+        "area_ha": 842.1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[18.65,47.77],[18.68,47.75],[18.72,47.76],[18.73,47.79],[18.70,47.81],[18.65,47.81],[18.62,47.79],[18.63,47.77],[18.65,47.77]]]
+      },
+      "properties": {
+        "source": "Copernicus EMS",
+        "activation": "EMSR759",
+        "event": "Danube Flood Hungary-Austria-Slovakia",
+        "date": "2024-09-16",
+        "satellite": "Sentinel-1 SAR",
+        "product_type": "Observed Flood Extent",
+        "area_ha": 312.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[18.96,47.60],[19.00,47.58],[19.04,47.57],[19.08,47.58],[19.10,47.61],[19.09,47.64],[19.05,47.66],[19.00,47.65],[18.97,47.63],[18.96,47.60]]]
+      },
+      "properties": {
+        "source": "Copernicus EMS",
+        "activation": "EMSR759",
+        "event": "Danube Flood Hungary-Austria-Slovakia",
+        "date": "2024-09-16",
+        "satellite": "Sentinel-1 SAR",
+        "product_type": "Observed Flood Extent",
+        "area_ha": 687.7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[18.88,47.72],[18.92,47.71],[18.96,47.71],[18.99,47.72],[19.00,47.75],[18.98,47.77],[18.95,47.77],[18.91,47.76],[18.89,47.74],[18.88,47.72]]]
+      },
+      "properties": {
+        "source": "Copernicus EMS",
+        "activation": "EMSR759",
+        "event": "Danube Flood Hungary-Austria-Slovakia",
+        "date": "2024-09-16",
+        "satellite": "Sentinel-1 SAR",
+        "product_type": "Observed Flood Extent",
+        "area_ha": 215.3
+      }
+    }
+  ]
+}
